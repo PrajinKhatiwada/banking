@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   title: "Banky",
   description: "Banky is a modern banking platform for every individuals.",
   icons:{
-    icon:'/icons/logo.svg'
+    icon:'/icons/logo.png'
   }
 };
 
